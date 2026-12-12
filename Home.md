@@ -38,6 +38,6 @@ I built it mainly for my modpack [ImmersiveRPG & MineColonies](https://www.curse
 | [For pack makers](For-Pack-Makers) | Definitions, recipes, boss tags, chest rules, charges, slots |
 | [[API]] | For HUD mods that draw the flasks themselves |
 | [[Compatibility]] | Curios, Accessories, RunelessRPG, JEI, Lootr, Statscope, RarityCore and more |
-| [Known limitations](Known-Limitations) | What Flaskborne cannot do (yet) |
+| [Known limitations](Known-Limitations) | What Flaskborne cannot do (yet), and what is planned |
 | [[FAQ]] | Common questions |
 | [[Credits]] | Mods, art, inspiration, license |
