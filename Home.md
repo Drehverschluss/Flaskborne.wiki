@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Drehverschluss/Flaskborne/main/docs/images/flaskborne-logo.png" alt="Flaskborne" width="128">
+  <img src="https://raw.githubusercontent.com/Drehverschluss/Flaskborne/main/docs/images/banner.png" alt="Flaskborne - RPG Potions">
 </p>
 
 # Flaskborne - RPG Potions
