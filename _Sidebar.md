@@ -5,6 +5,7 @@
 
 **Playing**
 - [[Flasks]]
+- [[Affixes]]
 - [Where flasks come from](Where-Flasks-Come-From)
 - [[Recycling]]
 - [HUD and keys](HUD-and-Keys)

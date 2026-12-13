@@ -18,6 +18,21 @@ Yes. Every sip runs on its own; the limit is the charges.
 **Where do I get better flasks?**
 From bosses killed by a player and from chests, also in structures of other mods. See [Where flasks come from](Where-Flasks-Come-From).
 
+**What are affixes, and how do I get them?**
+A flask can carry one prefix (recovery and charges) and one suffix (works for a few seconds after each sip). You find Flask Templates in structure chests and as boss drops and put them on a flask in the smithing table with a Tempered Bead. See [[Affixes]].
+
+**Can I reroll an affix?**
+No. The value is rolled when the template is found. A better template of the same slot replaces the affix; the other affix, quality and charges stay.
+
+**The smithing table shows a red arrow with my template.**
+The template does not fit that flask (look at its tooltip, for example "Only for over-time flasks"), the template has no roll yet (it rolls in your inventory), or the flask already has exactly that affix with that roll.
+
+**Why does my suffix not work?**
+A suffix only works during its effect window after a sip from that flask: as long as the sip runs over time, or 5 seconds after an instant sip. The bar in the HUD shows it.
+
+**The flask names are too long.**
+Switch the affixes off in the names: *Mods → Flaskborne → Config → Settings → Affixes in names*. The tooltip still shows them.
+
 **What do I do with flasks I do not need?**
 Break them down into shards, make Tempered Beads and raise the quality of your best flask. See [[Recycling]].
 
@@ -33,8 +48,8 @@ Move it: *Mods → Flaskborne → Config → Edit layout*. Or switch it off (`hu
 **Can I have more than two slots?**
 Yes, a pack changes both slot files. See [For pack makers](For-Pack-Makers#number-of-slots).
 
-**I changed a flask definition and nothing happened.**
-Definitions are loaded with the world. Leave the world and open it again (or restart the server); `/reload` is not enough.
+**I changed a flask definition or an affix file and nothing happened.**
+Definitions and affixes are loaded with the world. Leave the world and open it again (or restart the server); `/reload` is not enough.
 
 **Does it work on a server?**
 Yes. Install it on the server and on every client, together with Curios.

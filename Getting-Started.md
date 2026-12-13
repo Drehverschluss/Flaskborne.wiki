@@ -4,7 +4,7 @@
 
 1. Install NeoForge `21.1.265` or newer for Minecraft `1.21.1`.
 2. Install [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) `9.5.1` or newer.
-3. Put `flaskborne-neoforge-0.1.0+1.21.1.jar` into the `mods` folder of the **server and of every client**. Flaskborne adds items and a slot type, so a client without it cannot join a server with it.
+3. Put `flaskborne-neoforge-0.2.0+1.21.1.jar` into the `mods` folder of the **server and of every client**. Flaskborne adds items and a slot type, so a client without it cannot join a server with it.
 4. Optional: [RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg) for mana flasks, Accessories with the Accessories Compatibility Layer, JEI and the other mods on [[Compatibility]].
 
 ## Your first flask

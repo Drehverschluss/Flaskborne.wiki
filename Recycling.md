@@ -32,4 +32,10 @@ In the **smithing table**, with the **template slot empty**: flask in the base s
 
 Quality raises the amount of a sip and the highest number of charges by the same percentage. +20 % takes 20 beads, so 180 shards, for example 36 Gilded flasks. That is on purpose: quality is the long goal.
 
-The template slot is kept free for affixes on flasks in a later version.
+With a template in the template slot, the smithing table puts an affix on the flask instead (see [[Affixes]]); the two never get in each other's way.
+
+## Flask Templates
+
+A **Flask Template** you don't need breaks down into **2 Flask Shards**, alone in the crafting grid, rolled or not. A flask with affixes breaks down into the same shards as one without; its affixes are lost.
+
+![JEI: breaking down a template](https://raw.githubusercontent.com/Drehverschluss/Flaskborne/main/docs/images/jei-affixes.png)
