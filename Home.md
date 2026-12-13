@@ -22,7 +22,7 @@ I built it mainly for my modpack [ImmersiveRPG & MineColonies](https://www.curse
 ## Quick start
 
 1. Install NeoForge 21.1.265 or newer for Minecraft 1.21.1 and Curios API 9.5.1 or newer.
-2. Put the Flaskborne jar into the `mods` folder of the **server and every client**.
+2. Download Flaskborne from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/flaskborne-rpg-potions) and put the jar into the `mods` folder of the **server and every client**.
 3. Craft a Corked Life Flask, put it into a flask slot and press Ctrl+1. See [Getting started](Getting-Started).
 
 ## Pages
