@@ -13,8 +13,8 @@ Flaskborne needs **NeoForge 21.1.265+** for Minecraft 1.21.1 and **Curios API 9.
 | **RarityCore** | 1211.14.9+ | Tiers 1 to 4 show as Common to Epic. A pack's own RarityCore rules win. |
 | **Spell Engine** | tested with 1.10.9 | Kills by summons count for their owner. Ctrl+number does not cast spells. |
 | **Hudscope** | tested with 0.1.2 | Shows Life Recovery and Mana Recovery with its effects; Flaskborne's slots sit left of its belt. Drawing the flasks inside Hudscope through the [[API]] is *planned*. |
-| **Apotheosis** | 8.9.0+ | *New in 0.2.0.* Invaders count as bosses (30 charges per kill, 2 per hit), elites as minibosses (15), and both drop flasks and templates (rule file `flaskborne:apotheosis`). Flaskborne's affixes are not Apotheosis affixes and never go on gear. |
-| **Brutal Bosses** | 8.7+ | *New in 0.2.0.* Every Brutal Boss counts as a boss and drops flasks and templates (rule file `flaskborne:brutalbosses`). |
+| **Apotheosis** | tested with 8.9.0 | *New in 0.2.0.* Invaders count as bosses (30 charges per kill, 2 per hit), elites as minibosses (15), and both drop flasks and templates (rule file `flaskborne:apotheosis`). Flaskborne's affixes are not Apotheosis affixes and never go on gear. |
+| **Brutal Bosses** | tested with 8.7 | *New in 0.2.0.* Every Brutal Boss counts as a boss and drops flasks and templates (rule file `flaskborne:brutalbosses`). |
 | **Renegades** | tested with 0.1.0 | *New in 0.2.0.* The ten renegade classes drop flasks and templates (rule file `flaskborne:renegades`). |
 | **Gearscope** | tested with 0.5.1 | Shows the flask slots as their own tab (through Accessories) and counts the attribute bonuses of Wind, Bulwark and Anvil while their effect window runs, like those of a potion. |
 | **Loot Integrations** | | Cuts chests down to a number of stacks after the loot is rolled, so flasks, shards and templates are rarer there. Boss drops are rolled once per death, also when Loot Integrations rolls more tables for a boss. |
